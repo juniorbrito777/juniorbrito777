@@ -9,7 +9,10 @@
 - HTML5
 - CSS3
 - JavaScript
+- Java
+- Python
 - C
+- SQL e MySQL
 - Git e GitHub
 
 ## 📚 Atualmente estudando
