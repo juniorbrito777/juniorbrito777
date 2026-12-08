@@ -21,11 +21,11 @@
 
 ## 💡 Meus projetos
 
-🐾 **PetJunior** — Site desenvolvido com HTML e CSS.
+- 🐾 [PetJunior](https://github.com/juniorbrito777/site-petjunior-html-css) — Site institucional de pet shop desenvolvido com HTML e CSS.
 
-📱 **Projeto de Aplicativo** — Desenvolvimento de aplicativo acadêmico.
+- 🍽️ [Sabor Fome](https://github.com/juniorbrito777/Sabor-Fome-App) — Projeto acadêmico de prototipagem de aplicativo mobile, com participação na análise, definição e documentação de requisitos funcionais e não funcionais.
 
-🤖 **Automação com IA** — Projeto acadêmico envolvendo inteligência artificial.
+- 🤖 Automação com IA — Projeto acadêmico envolvendo inteligência artificial e automação.
 
 ## 🎯 Objetivo
 
