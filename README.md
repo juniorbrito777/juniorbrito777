@@ -21,7 +21,8 @@
 - Lógica de Programação
 - Desenvolvimento de Aplicativos
 - Automação com Inteligência Artificial
-
+- Banco de Dados
+- Engenharia de Requisitos
 ## 💡 Meus projetos
 
 - 🐾 [PetJunior](https://github.com/juniorbrito777/site-petjunior-html-css) — Site institucional de pet shop desenvolvido com HTML e CSS.
