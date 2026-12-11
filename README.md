@@ -48,7 +48,8 @@ Busco oportunidades de estágio ou posições de nível júnior na área de Tecn
 
 Tenho interesse em aplicar meus conhecimentos em programação, desenvolvimento web, banco de dados e engenharia de requisitos, contribuindo com projetos e soluções tecnológicas enquanto continuo aprimorando minhas habilidades profissionais.
 
-## 📫 Entre em contato
+## 📫 Contato
 
-- [LinkedIn](https://www.linkedin.com/in/junior-brito-8787383b3/)
-- [GitHub](https://github.com/juniorbrito777)
+- 💼 **LinkedIn:** [Acesse meu perfil](https://www.linkedin.com/in/junior-brito-8787383b3/)
+- 💻 **GitHub:** [juniorbrito777](https://github.com/juniorbrito777)
+- 🌐 **Portfólio:** [Acesse meu portfólio](https://juniorbrito777.github.io/portfolio-profissional/)
