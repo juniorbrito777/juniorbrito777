@@ -25,12 +25,11 @@
 - Engenharia de Requisitos
 ## 💡 Meus projetos
 
-- 🐾 [PetJunior](https://github.com/juniorbrito777/site-petjunior-html-css) — Site institucional de pet shop desenvolvido com HTML e CSS.
+- 🐾 **[PetJunior](https://github.com/juniorbrito777/site-petjunior-html-css)** — Desenvolvimento de site institucional para pet shop, utilizando HTML5 e CSS3, com foco em estruturação de páginas e estilização.
 
-- 🍽️ [Sabor Fome](https://github.com/juniorbrito777/Sabor-Fome-App) — Projeto acadêmico de prototipagem de aplicativo mobile, com participação na análise, definição e documentação de requisitos funcionais e não funcionais.
+- 🍽️ **[Sabor Fome](https://github.com/juniorbrito777/Sabor-Fome-App)** — Projeto acadêmico de prototipagem de aplicativo mobile para descoberta de restaurantes. Minha contribuição envolveu análise, definição e documentação de requisitos funcionais e não funcionais.
 
-- 🤖 Automação com IA — Projeto acadêmico envolvendo inteligência artificial e automação.
-
+- 🤖 **Automação com IA** — Projeto acadêmico envolvendo conceitos de inteligência artificial e automação, explorando possibilidades de aplicação da tecnologia na criação de soluções digitais.
 ## 🎯 Objetivo profissional
 
 Busco oportunidades de estágio ou posições de nível júnior na área de Tecnologia da Informação, especialmente em desenvolvimento de software e análise de sistemas.
