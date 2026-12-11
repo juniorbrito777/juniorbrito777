@@ -17,12 +17,14 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ## 📚 Atualmente estudando
 
-- Desenvolvimento Web
-- Lógica de Programação
-- Desenvolvimento de Aplicativos
-- Automação com Inteligência Artificial
-- Banco de Dados
-- Engenharia de Requisitos
+- 🌐 Desenvolvimento Web (HTML, CSS e JavaScript)
+- 💻 Lógica de Programação e Algoritmos
+- 📱 Desenvolvimento de Aplicativos
+- 🤖 Automação com Inteligência Artificial
+- 🗄️ Banco de Dados (SQL e MySQL)
+- 📋 Engenharia de Requisitos
+- 🔧 Controle de versão com Git e GitHub
+- ☕ Programação com Java e Python
 ## 💡 Meus projetos
 
 - 🐾 **[PetJunior](https://github.com/juniorbrito777/site-petjunior-html-css)** — Desenvolvimento de site institucional para pet shop, utilizando HTML5 e CSS3, com foco em estruturação de páginas e estilização.
