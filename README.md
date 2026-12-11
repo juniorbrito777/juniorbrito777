@@ -25,6 +25,16 @@
 - 📋 Engenharia de Requisitos
 - 🔧 Controle de versão com Git e GitHub
 - ☕ Programação com Java e Python
+
+## 🎯 Áreas de interesse
+
+- Desenvolvimento de Software
+- Desenvolvimento Web
+- Análise e Desenvolvimento de Sistemas
+- Engenharia de Requisitos
+- Banco de Dados
+- Inteligência Artificial e Automação
+- Suporte e Tecnologia da Informação
 ## 💡 Meus projetos
 
 - 🐾 **[PetJunior](https://github.com/juniorbrito777/site-petjunior-html-css)** — Desenvolvimento de site institucional para pet shop, utilizando HTML5 e CSS3, com foco em estruturação de páginas e estilização.
