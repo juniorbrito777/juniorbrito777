@@ -31,9 +31,11 @@
 
 - 🤖 Automação com IA — Projeto acadêmico envolvendo inteligência artificial e automação.
 
-## 🎯 Objetivo
+## 🎯 Objetivo profissional
 
-Evoluir constantemente como desenvolvedor, adquirir experiência prática e construir soluções utilizando a tecnologia.
+Busco oportunidades de estágio ou posições de nível júnior na área de Tecnologia da Informação, especialmente em desenvolvimento de software e análise de sistemas.
+
+Tenho interesse em aplicar meus conhecimentos em programação, desenvolvimento web, banco de dados e engenharia de requisitos, contribuindo com projetos e soluções tecnológicas enquanto continuo aprimorando minhas habilidades profissionais.
 
 ## 📫 Entre em contato
 
